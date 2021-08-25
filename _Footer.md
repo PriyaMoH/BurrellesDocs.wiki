@@ -1,0 +1,1 @@
+__All rights with Ninestars Information Technology
